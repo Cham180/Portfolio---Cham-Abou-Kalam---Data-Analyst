@@ -1,0 +1,184 @@
+/* =========================
+   THEME GLOBAL – BEIGE PRO
+   ========================= */
+:root{
+  --bg: #f5f1eb;        
+  --bg-alt: #efe9e1;    
+  --card: #ffffff;    
+  --border: #e3ddd4;
+
+  --text: #2f2f2f;
+  --muted: #6b6b6b;
+
+  --accent: #c3a97e;   
+  --accent-soft: #e7dcc7;
+}
+
+/* Base */
+body {
+  background: linear-gradient(180deg, var(--bg), var(--bg-alt));
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Assure que le body occupe toute la hauteur de la page */
+}
+
+/* SECTION principale pour faire prendre toute la hauteur de la page */
+section {
+  flex-grow: 1; /* Permet au contenu principal de grandir pour occuper l'espace disponible */
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: var(--bg);
+}
+
+/* HERO ACCUEIL */
+.hero-full {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 80vh; /* La hauteur de la section d'accueil, ajuste-la si nécessaire */
+  text-align: center;
+  color: var(--text);
+}
+
+.hero-big {
+  font-size: 120px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-name {
+  font-size: 36px;
+  color: var(--muted);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--bg);
+  padding: 20px 0;
+  text-align: center;
+  color: var(--text);
+}
+
+
+.photo-profil {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 4px solid var(--border);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+
+.btn {
+  background-color: transparent !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+}
+
+.btn:hover {
+  background-color: var(--accent);
+  color: white !important;
+}
+
+/* Titres stylés */
+.hero-big, h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+/* Texte normal */
+body, p, li {
+  font-family: Arial, sans-serif;
+}
+
+.hero-big {
+  font-size: 110px;
+  letter-spacing: 2px;
+}
+
+/* Bloc CV plus compact */
+.cv-box {
+  max-width: 600px;      /* réduit la largeur */
+  margin: 0 auto;        /* centre le bloc */
+  padding: 20px;         /* réduit l'espace intérieur */
+}
+
+
+.cv-box {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.cv-box h2 {
+  margin-bottom: 10px;
+}
+
+.cv-box p {
+  margin-bottom: 15px;
+}
+
+.card .btn {
+  margin-top: 10px;
+}
+
+/* Prénom (Cham) */
+.hero-big {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 110px;
+}
+
+/* Nom de famille */
+.hero-name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 38px;
+  color: var(--muted);
+}
+
+/* Texte sous le nom (IMPORTANT) */
+.hero-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+}
+
+/* Phrase alternance */
+.hero-subtitle + p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text);
+  margin-top: 15px;
+}
+
+.hero-name {
+  letter-spacing: 1px;
+}
+
+
+/* Structure page pour footer en bas */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Le contenu prend tout l’espace */
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+}
